@@ -2,6 +2,7 @@ import { faTrash } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import clsx from 'clsx'
 
+import Translate, { translate } from '@docusaurus/Translate'
 import Details from '@theme/Details'
 
 import ResultTable from './ResultTable'
@@ -18,9 +19,16 @@ function ResultSection({ id, index, result, onRemove }: ResultSectionProps) {
           event.stopPropagation()
           onRemove(id)
         }}
-        title="Remove from list"
+        title={translate({
+          id: 'demo.results.removeTitle',
+          message: 'Remove from list',
+          description: 'Tooltip for removing an analysis result',
+        })}
       >
-        <FontAwesomeIcon icon={faTrash} size="lg" /> Remove
+        <FontAwesomeIcon icon={faTrash} size="lg" />{' '}
+        <Translate id="demo.results.remove" description="Button label for removing an analysis result">
+          Remove
+        </Translate>
       </button>
     </summary>
   )

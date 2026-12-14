@@ -4,6 +4,8 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import clsx from 'clsx'
 import { type DropzoneOptions, useDropzone } from 'react-dropzone'
 
+import Translate from '@docusaurus/Translate'
+
 import styles from './styles.module.css'
 
 function DropZone({ isAnalyzing, onDrop }: DropZoneProps) {
@@ -20,13 +22,25 @@ function DropZone({ isAnalyzing, onDrop }: DropZoneProps) {
       <div>
         {isAnalyzing ? (
           <>
-            <FontAwesomeIcon icon={faCog} size="lg" spin /> Analyzing file…
+            <FontAwesomeIcon icon={faCog} size="lg" spin />{' '}
+            <Translate id="demo.dropzone.analyzing" description="Status shown while a media file is analyzed">
+              Analyzing file…
+            </Translate>
           </>
         ) : (
           <>
-            <FontAwesomeIcon icon={faHandRock} size="lg" /> Drop a media file here!
+            <FontAwesomeIcon icon={faHandRock} size="lg" />{' '}
+            <Translate id="demo.dropzone.prompt" description="Instruction to drop a media file for analysis">
+              Drop a media file here!
+            </Translate>
             <br />
-            <span className={styles.dropZoneSmall}>(or click)</span>
+            <span className={styles.dropZoneSmall}>
+              (
+              <Translate id="demo.dropzone.orClick" description="Alternative instruction to choose a file">
+                or click
+              </Translate>
+              )
+            </span>
             <input type="file" {...getInputProps()} />
           </>
         )}

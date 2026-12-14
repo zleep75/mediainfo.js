@@ -2,6 +2,8 @@ import mediaInfoFactory from 'mediainfo.js'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { MediaInfo, ReadChunkFunc } from 'mediainfo.js'
 
+import { translate } from '@docusaurus/Translate'
+
 const readChunkFunc: (file: File) => ReadChunkFunc = (file) => async (chunkSize, offset) =>
   new Uint8Array(await file.slice(offset, offset + chunkSize).arrayBuffer())
 
@@ -26,7 +28,12 @@ function useMediaInfo() {
 
   const analyzeFile = useCallback(async (file: File) => {
     if (!mediaInfoRef.current) {
-      throw new Error('MediaInfo not initialized')
+      throw new Error(
+        translate({
+          id: 'demo.error.notInitialized',
+          message: 'MediaInfo is not initialized yet.',
+        })
+      )
     }
 
     setIsAnalyzing(true)

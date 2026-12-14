@@ -5,6 +5,7 @@
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start --no-open --no-minify",
+    "start:zh-CN": "docusaurus start --locale zh-CN --no-open --no-minify",
     "build": "docusaurus build",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
@@ -30,7 +31,7 @@
     "@fortawesome/react-fontawesome": "^3.5.0",
     "@mdx-js/react": "^3.1.1",
     "clsx": "^2.1.1",
-    "mediainfo.js": "link:../mediainfo.js",
+    "mediainfo.js": "file:../mediainfo.js",
     "postcss-color-mod-function": "^4.1.1",
     "postcss-each": "0.10.0",
     "prism-react-renderer": "^2.4.1",
@@ -77,5 +78,8 @@
     "overrides": {
       "postcss-each": "0.10.0"
     }
+  },
+  "overrides": {
+    "postcss-each": "0.10.0"
   }
 }

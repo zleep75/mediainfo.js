@@ -1,3 +1,31 @@
+.header {
+  align-items: flex-start;
+  display: flex;
+  gap: var(--ifm-spacing-horizontal);
+  justify-content: space-between;
+}
+
+.localeLink {
+  flex-shrink: 0;
+  margin-top: 0.5rem;
+}
+
+.title {
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.9rem;
+  margin-bottom: 1.25rem;
+}
+
+@media (max-width: 576px) {
+  .header {
+    flex-wrap: wrap;
+  }
+}
+
 .dropzone {
   align-items: center;
   border-color: var(--ifm-color-gray-600);
