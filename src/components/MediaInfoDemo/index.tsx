@@ -71,7 +71,7 @@ function MediaInfoDemo() {
           <div>
             <h1 className={styles.title}>
               <Translate id="demo.heading" description="The main heading of the media analysis app">
-                mediainfo.js
+                Media File Technical Parameter Analysis
               </Translate>
             </h1>
             <p className={styles.subtitle}>

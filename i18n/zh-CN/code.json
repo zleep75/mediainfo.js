@@ -1,6 +1,6 @@
 {
   "demo.pageTitle": {
-    "message": "mediainfo.js"
+    "message": "媒体文件技术参数分析"
   },
   "demo.pageDescription": {
     "message": "使用 WebAssembly 在浏览器中提取媒体文件的元数据。"
@@ -18,7 +18,7 @@
     "description": "Alternative instruction to choose a file"
   },
   "demo.heading": {
-    "message": "mediainfo.js",
+    "message": "媒体文件技术参数分析",
     "description": "The main heading of the media analysis app"
   },
   "demo.subtitle": {

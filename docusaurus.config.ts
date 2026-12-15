@@ -6,7 +6,7 @@ import extractVersionsPlugin from './plugins/extractVersions'
 import postcss from './plugins/postcss'
 import webpackResolveWasm from './plugins/webpackResolveWasm'
 
-const PROJECT_NAME = 'mediainfo.js'
+const PROJECT_NAME = 'Media File Technical Parameter Analysis'
 const ORGANIZATION_NAME = 'buzz'
 const SHORT_DESCRIPTION = 'Extract media file metadata in the browser using WebAssembly.'
 const URL = 'https://mediainfo.js.org/'
